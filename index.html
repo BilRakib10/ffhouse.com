@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FF HOUSE - Graphisme, Sérigraphie & Ingénierie Sonore</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #0a0a0a;
+            color: #f8f8f8;
+        }
+        .gradient-text {
+            background: linear-gradient(90deg, #ff4d4d, #f9cb28);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-black bg-opacity-90 z-50 py-4 px-6 shadow-lg">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="flex items-center">
+                <span class="text-2xl font-bold gradient-text">FF HOUSE</span>
+            </div>
+            <div class="hidden md:flex space-x-8">
+                <a href="#home" class="text-white hover:text-yellow-400 transition">Accueil</a>
+                <a href="#services" class="text-white hover:text-yellow-400 transition">Services</a>
+                <a href="#portfolio" class="text-white hover:text-yellow-400 transition">Portfolio</a>
+                <a href="#about" class="text-white hover:text-yellow-400 transition">À Propos</a>
+                <a href="#contact" class="text-white hover:text-yellow-400 transition">Contact</a>
+            </div>
+            <div class="md:hidden">
+                <button id="menu-toggle" class="text-white focus:outline-none">
+                    <i data-feather="menu"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden fixed inset-0 bg-black bg-opacity-95 z-40 pt-20">
+        <div class="flex flex-col items-center space-y-8 text-xl py-10">
+            <a href="#home" class="text-white hover:text-yellow-400 transition">Accueil</a>
+            <a href="#services" class="text-white hover:text-yellow-400 transition">Services</a>
+            <a href="#portfolio" class="text-white hover:text-yellow-400 transition">Portfolio</a>
+            <a href="#about" class="text-white hover:text-yellow-400 transition">À Propos</a>
+            <a href="#contact" class="text-white hover:text-yellow-400 transition">Contact</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-32 pb-20 px-6 bg-gradient-to-b from-black to-gray-900">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-10 md:mb-0" data-aos="fade-right">
+                <h1 class="text-4xl md:text-6xl font-bold mb-6 leading-tight">
+                    <span class="gradient-text">Création</span> audacieuse, <br>
+                    <span class="gradient-text">Innovation</span> sonore, <br>
+                    <span class="gradient-text">Impression</span> de qualité.
+                </h1>
+                <p class="text-gray-300 mb-8 text-lg">
+                    FF HOUSE allie expertise en graphisme, sérigraphie et ingénierie sonore pour donner vie à vos projets les plus ambitieux.
+                </p>
+                <div class="flex space-x-4">
+                    <a href="#contact" class="bg-gradient-to-r from-red-500 to-yellow-500 text-white px-6 py-3 rounded-full font-medium hover:opacity-90 transition">Nous contacter</a>
+                    <a href="#portfolio" class="border border-white text-white px-6 py-3 rounded-full font-medium hover:bg-white hover:text-black transition">Voir nos réalisations</a>
+                </div>
+            </div>
+            <div class="md:w-1/2" data-aos="fade-left">
+                <div class="relative">
+                    <div class="absolute -inset-4 bg-gradient-to-r from-red-500 to-yellow-500 rounded-2xl opacity-20 blur"></div>
+                    <img src="portefolio3.jpeg" alt="FF HOUSE Services" class="relative rounded-xl w-full h-auto shadow-2xl">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 px-6 bg-gray-900">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Nos <span class="gradient-text">Expertises</span></h2>
+                <p class="text-gray-300 max-w-2xl mx-auto">Une combinaison unique de compétences pour des résultats exceptionnels</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Graphisme -->
+                <div class="bg-gray-800 rounded-xl p-8 service-card transition duration-300" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-16 h-16 bg-gradient-to-r from-red-500 to-yellow-500 rounded-full flex items-center justify-center mb-6">
+                        <i data-feather="pen-tool" class="text-white w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Graphisme</h3>
+                    <p class="text-gray-300 mb-4">
+                        Créations visuelles percutantes : logos, identités visuelles, affiches, packaging et supports digitaux.
+                    </p>
+                    <ul class="space-y-2 text-gray-300">
+                        <li class="flex items-center"><i data-feather="check" class="w-4 h-4 mr-2 text-yellow-400"></i> Design print & digital</li>
+                        <li class="flex items-center"><i data-feather="check" class="w-4 h-4 mr-2 text-yellow-400"></i> Identité visuelle</li>
+                        <li class="flex items-center"><i data-feather="check" class="w-4 h-4 mr-2 text-yellow-400"></i> Direction artistique</li>
+                    </ul>
+                </div>
+                
+                <!-- Sérigraphie -->
+                <div class="bg-gray-800 rounded-xl p-8 service-card transition duration-300" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-16 h-16 bg-gradient-to-r from-red-500 to-yellow-500 rounded-full flex items-center justify-center mb-6">
+                        <i data-feather="printer" class="text-white w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Sérigraphie</h3>
+                    <p class="text-gray-300 mb-4">
+                        Impression de qualité sur tous supports : textiles, papiers, plastiques avec des finitions premium.
+                    </p>
+                    <ul class="space-y-2 text-gray-300">
+                        <li class="flex items-center"><i data-feather="check" class="w-4 h-4 mr-2 text-yellow-400"></i> T-shirts & textiles</li>
+                        <li class="flex items-center"><i data-feather="check" class="w-4 h-4 mr-2 text-yellow-400"></i> Affiches & posters</li>
+                        <li class="flex items-center"><i data-feather="check" class="w-4 h-4 mr-2 text-yellow-400"></i> Objets promotionnels</li>
+                    </ul>
+                </div>
+                
+                <!-- Ingénierie Sonore -->
+                <div class="bg-gray-800 rounded-xl p-8 service-card transition duration-300" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-16 h-16 bg-gradient-to-r from-red-500 to-yellow-500 rounded-full flex items-center justify-center mb-6">
+                        <i data-feather="music" class="text-white w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Ingénierie Sonore</h3>
+                    <p class="text-gray-300 mb-4">
+                        Solutions audio sur mesure : enregistrement, mixage, mastering et installations sonores professionnelles.
+                    </p>
+                    <ul class="space-y-2 text-gray-300">
+                        <li class="flex items-center"><i data-feather="check" class="w-4 h-4 mr-2 text-yellow-400"></i> Studio d'enregistrement</li>
+                        <li class="flex items-center"><i data-feather="check" class="w-4 h-4 mr-2 text-yellow-400"></i> Événements live</li>
+                        <li class="flex items-center"><i data-feather="check" class="w-4 h-4 mr-2 text-yellow-400"></i> Installations permanentes</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-20 px-6 bg-black">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Nos <span class="gradient-text">Réalisations</span></h2>
+                <p class="text-gray-300 max-w-2xl mx-auto">Découvrez une sélection de nos projets les plus marquants</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Projet 1 -->
+                <div class="relative group overflow-hidden rounded-xl" data-aos="fade-up" data-aos-delay="100">
+                    <img src="portefolio1.jpeg" alt="Projet Graphisme" class="w-full h-64 object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end p-6">
+                        <div>
+                            <h3 class="text-white text-xl font-bold mb-1">Identité visuelle</h3>
+                            <p class="text-gray-300">Création complète pour une marque de streetwear</p>
+                            <span class="inline-block mt-2 px-3 py-1 bg-yellow-500 text-black rounded-full text-sm font-medium">Graphisme</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Projet 2 -->
+                <div class="relative group overflow-hidden rounded-xl" data-aos="fade-up" data-aos-delay="200">
+                    <img src="MOMO.jpg" alt="Projet Sérigraphie" class="w-full h-64 object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end p-6">
+                        <div>
+                            <h3 class="text-white text-xl font-bold mb-1">Collection limitée</h3>
+                            <p class="text-gray-300">Sérigraphie sur textile pour un artiste contemporain</p>
+                            <span class="inline-block mt-2 px-3 py-1 bg-red-500 text-white rounded-full text-sm font-medium">Sérigraphie</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Projet 3 -->
+                <div class="relative group overflow-hidden rounded-xl" data-aos="fade-up" data-aos-delay="300">
+                    <img src="Aff son.jpg" alt="Projet Son" class="w-full h-64 object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end p-6">
+                        <div>
+                            <h3 class="text-white text-xl font-bold mb-1">Festival Electro</h3>
+                            <p class="text-gray-300">Installation sonore et régie technique complète</p>
+                            <span class="inline-block mt-2 px-3 py-1 bg-purple-500 text-white rounded-full text-sm font-medium">Son</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12" data-aos="fade-up">
+                <a href="#" class="inline-flex items-center text-yellow-400 hover:text-yellow-300 transition">
+                    Voir tous nos projets
+                    <i data-feather="arrow-right" class="ml-2 w-5 h-5"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 px-6 bg-gray-900">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-10 md:mb-0" data-aos="fade-right">
+                <div class="relative">
+                    <div class="absolute -inset-4 bg-gradient-to-r from-red-500 to-yellow-500 rounded-2xl opacity-20 blur"></div>
+                    <img src="HOUSE.jpeg" alt="Équipe FF HOUSE" class="relative rounded-xl w-full h-auto shadow-2xl">
+                </div>
+            </div>
+            <div class="md:w-1/2 md:pl-12" data-aos="fade-left">
+                <h2 class="text-3xl md:text-4xl font-bold mb-6">Notre <span class="gradient-text">Philosophie</span></h2>
+                <p class="text-gray-300 mb-6">
+                    Fondée en 2019, FF HOUSE réunit une équipe pluridisciplinaire passionnée par la création sous toutes ses formes. Notre approche allie savoir-faire artisanal et technologies de pointe.
+                </p>
+                <p class="text-gray-300 mb-8">
+                    Nous croyons en la puissance des collaborations et en la complémentarité de nos expertises pour offrir à nos clients des solutions globales et cohérentes.
+                </p>
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="bg-gray-800 p-4 rounded-lg">
+                        <h3 class="text-yellow-400 text-2xl font-bold mb-2">150+</h3>
+                        <p class="text-gray-300">Projets réalisés</p>
+                    </div>
+                    <div class="bg-gray-800 p-4 rounded-lg">
+                        <h3 class="text-yellow-400 text-2xl font-bold mb-2">98%</h3>
+                        <p class="text-gray-300">Clients satisfaits</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 px-6 bg-black">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Travaillons <span class="gradient-text">ensemble</span></h2>
+                <p class="text-gray-300 max-w-2xl mx-auto">Discutons de votre projet et trouvons la solution parfaite</p>
+            </div>
+            
+            <div class="flex flex-col md:flex-row">
+                <div class="md:w-1/2 mb-10 md:mb-0 md:pr-10" data-aos="fade-right">
+                    <h3 class="text-xl font-bold mb-6">Nos coordonnées</h3>
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="bg-gradient-to-r from-red-500 to-yellow-500 p-3 rounded-full mr-4">
+                                <i data-feather="map-pin" class="text-white w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium text-white mb-1">Adresse</h4>
+                                <p class="text-gray-300">KARA, (Von ADJI TRANSPORT) & LOME (Adidogomè Gbomamè) - TOGO</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="bg-gradient-to-r from-red-500 to-yellow-500 p-3 rounded-full mr-4">
+                                <i data-feather="mail" class="text-white w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium text-white mb-1">Email</h4>
+                                <p class="text-gray-300">ffstudio7229@gmail.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="bg-gradient-to-r from-red-500 to-yellow-500 p-3 rounded-full mr-4">
+                                <i data-feather="phone" class="text-white w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium text-white mb-1">Téléphone</h4>
+                                <p class="text-gray-300">(+228) 92046537 / 79728254 / 93029812</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <h3 class="text-xl font-bold mt-12 mb-6">Nos horaires</h3>
+                    <div class="bg-gray-900 rounded-xl p-6">
+                        <div class="flex justify-between py-3 border-b border-gray-800">
+                            <span class="text-gray-300">Lundi - Samedi</span>
+                            <span class="text-white">24h/24h</span>
+                        </div>
+                        <div class="flex justify-between py-3">
+                            <span class="text-gray-300">Dimanche</span>
+                            <span class="text-white">10h - 14h</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="md:w-1/2" data-aos="fade-left">
+                    <form class="bg-gray-900 rounded-xl p-8">
+                        <div class="mb-6">
+                            <label for="name" class="block text-gray-300 mb-2">Votre nom</label>
+                            <input type="text" id="name" class="w-full bg-gray-800 border border-gray-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:ring-2 focus:ring-yellow-500">
+                        </div>
+                        
+                        <div class="mb-6">
+                            <label for="email" class="block text-gray-300 mb-2">Votre email</label>
+                            <input type="email" id="email" class="w-full bg-gray-800 border border-gray-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:ring-2 focus:ring-yellow-500">
+                        </div>
+                        
+                        <div class="mb-6">
+                            <label for="service" class="block text-gray-300 mb-2">Service concerné</label>
+                            <select id="service" class="w-full bg-gray-800 border border-gray-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:ring-2 focus:ring-yellow-500">
+                                <option value="">Sélectionnez un service</option>
+                                <option value="graphisme">Graphisme</option>
+                                <option value="serigraphie">Sérigraphie</option>
+                                <option value="son">Ingénierie Sonore</option>
+                            </select>
+                        </div>
+                        
+                        <div class="mb-6">
+                            <label for="message" class="block text-gray-300 mb-2">Votre message</label>
+                            <textarea id="message" rows="5" class="w-full bg-gray-800 border border-gray-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:ring-2 focus:ring-yellow-500"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="w-full bg-gradient-to-r from-red-500 to-yellow-500 text-white font-medium py-3 px-6 rounded-lg hover:opacity-90 transition">Envoyer le message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 py-12 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <span class="text-2xl font-bold gradient-text">FF HOUSE</span>
+                    <p class="text-gray-400 mt-2">Création sans limites depuis 2021 </p>
+                </div>
+                
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-white transition">
+                        <i data-feather="facebook" class="w-5 h-5"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition">
+                        <i data-feather="instagram" class="w-5 h-5"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition">
+                        <i data-feather="twitter" class="w-5 h-5"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition">
+                        <i data-feather="linkedin" class="w-5 h-5"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-10 pt-10 flex flex-col md:flex-row justify-between">
+                <div class="text-gray-400 text-sm mb-6 md:mb-0">
+                    &copy; 2025 FF HOUSE. Tous droits réservés.
+                </div>
+                
+                <div class="flex flex-col md:flex-row space-y-2 md:space-y-0 md:space-x-6 text-sm">
+                    <a href="#" class="text-gray-400 hover:text-white transition">Mentions légales</a>
+                    <a href="#" class="text-gray-400 hover:text-white transition">Politique de confidentialité</a>
+                    <a href="#" class="text-gray-400 hover:text-white transition">Conditions générales</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="fixed bottom-6 right-6 bg-gradient-to-r from-red-500 to-yellow-500 text-white p-3 rounded-full shadow-lg opacity-0 invisible transition-all duration-300">
+        <i data-feather="arrow-up" class="w-5 h-5"></i>
+    </button>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('menu-toggle').addEventListener('click', function() {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+            feather.replace();
+        });
+
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', function() {
+                document.getElementById('mobile-menu').classList.add('hidden');
+            });
+        });
+
+        // Back to top button
+        window.addEventListener('scroll', function() {
+            const backToTopButton = document.getElementById('back-to-top');
+            if (window.pageYOffset > 300) {
+                backToTopButton.classList.remove('opacity-0', 'invisible');
+                backToTopButton.classList.add('opacity-100', 'visible');
+            } else {
+                backToTopButton.classList.remove('opacity-100', 'visible');
+                backToTopButton.classList.add('opacity-0', 'invisible');
+            }
+        });
+
+        document.getElementById('back-to-top').addEventListener('click', function() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // Initialize animations
+        AOS.init({
+            duration: 800,
+            once: true
+        });
+
+        // Replace all icons
+        feather.replace();
+    </script>
+</body>
+</html>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+</html>
